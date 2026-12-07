@@ -1,0 +1,22 @@
+:root {
+  --color-bg: #0A0A0B;
+  --color-surface: #161618;
+  --color-surface-2: #222226;
+  --color-border: #2E2E33;
+  --color-text: #FFFFFF;
+  --color-text-muted: #A6A6AD;
+  --color-red: #E3262B;
+  --color-red-stamp: #C9313D;
+  --color-red-dark: #9E1C22;
+  --color-paper: #ECE9E2;
+  --color-success: #FFFFFF;
+
+  --font-display: 'Stardos Stencil', 'Impact', sans-serif;
+  --font-hand: 'Permanent Marker', 'Comic Sans MS', cursive;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --radius-card: 14px;
+  --radius-button: 999px;
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, .5);
+  --space: 8px;
+}

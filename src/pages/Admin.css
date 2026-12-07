@@ -1,0 +1,113 @@
+.admin {
+  align-items: stretch;
+  gap: calc(var(--space) * 3);
+}
+
+.admin__error {
+  color: var(--color-red);
+  background: rgba(227, 38, 43, .1);
+  padding: calc(var(--space) * 1.5);
+  border-radius: 8px;
+  font-size: .9rem;
+}
+
+.admin__section {
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  padding: calc(var(--space) * 2.5);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 2);
+}
+
+.admin__section h2 {
+  font-size: 1.1rem;
+}
+
+.admin__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin__info {
+  color: var(--color-text-muted);
+  font-size: .9rem;
+}
+
+.admin__round {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin__round .countdown {
+  font-size: 1.5rem;
+}
+
+.admin__actions {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 1.5);
+}
+
+.admin__preview {
+  background: var(--color-surface-2);
+  border-radius: 8px;
+  padding: calc(var(--space) * 2);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 1);
+}
+
+.admin__preview h3 {
+  font-size: .9rem;
+  text-transform: none;
+  letter-spacing: normal;
+  font-family: var(--font-body);
+}
+
+.admin__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--space) * 1);
+  padding: calc(var(--space) * 1) 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: .9rem;
+}
+
+.admin__prompt {
+  display: block;
+  width: 100%;
+  font-size: .75rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.admin__participants {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 1);
+}
+
+.admin__participants h3 {
+  font-size: .9rem;
+  text-transform: none;
+  letter-spacing: normal;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.admin__participant {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: calc(var(--space) * 0.5) 0;
+}
+
+.admin__beamer-link {
+  text-align: center;
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  font-size: .9rem;
+}

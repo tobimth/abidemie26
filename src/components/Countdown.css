@@ -1,0 +1,10 @@
+.countdown {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  text-align: center;
+  letter-spacing: .04em;
+}
+
+.countdown--urgent {
+  color: var(--color-red);
+}

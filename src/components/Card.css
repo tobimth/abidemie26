@@ -1,0 +1,19 @@
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: calc(var(--space) * 3);
+  box-shadow: var(--shadow-card);
+  width: 100%;
+  text-align: left;
+}
+
+button.card {
+  cursor: pointer;
+  transition: transform .1s, border-color .15s;
+}
+
+button.card:hover {
+  border-color: var(--color-red);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,95 @@
+.beamer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--space) * 4);
+  padding: calc(var(--space) * 4);
+  text-align: center;
+}
+
+.beamer__slide {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 800px;
+}
+
+.beamer__question {
+  font-size: 2rem;
+  margin-bottom: calc(var(--space) * 4);
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.beamer__bars {
+  width: 100%;
+}
+
+.beamer__bars .stat-bar__track {
+  height: 48px;
+}
+
+.beamer__bars .stat-bar__value {
+  font-size: 1.3rem;
+}
+
+.beamer__bars .stat-bar__label {
+  font-size: 1.1rem;
+}
+
+.beamer__mean {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin-top: calc(var(--space) * 2);
+}
+
+.beamer__estimate {
+  display: flex;
+  gap: calc(var(--space) * 6);
+}
+
+.beamer__est-label {
+  display: block;
+  font-size: 1.2rem;
+  color: var(--color-text-muted);
+  margin-bottom: calc(var(--space) * 1);
+}
+
+.beamer__est-value {
+  font-family: var(--font-display);
+  font-size: 5rem;
+}
+
+.beamer__est-value--actual {
+  color: var(--color-red);
+}
+
+.beamer__info {
+  font-size: 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.beamer__footer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 800px;
+  font-size: .85rem;
+  color: var(--color-text-muted);
+}
+
+.beamer__hint {
+  font-size: .8rem;
+  color: var(--color-text-muted);
+}
+
+.beamer .countdown {
+  font-size: 8rem;
+}
