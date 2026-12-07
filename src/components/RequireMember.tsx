@@ -12,7 +12,10 @@ export function RequireMember({ children }: { children: ReactNode }) {
       const member = await checkMembership()
       setState(member ? 'member' : 'gate')
     }
-    init().catch(() => setState('gate'))
+    init().catch((err) => {
+      console.error('Auth init failed:', err)
+      setState('gate')
+    })
   }, [])
 
   if (state === 'loading') return <div className="page"><p>Laden...</p></div>

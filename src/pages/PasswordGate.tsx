@@ -21,8 +21,9 @@ export function PasswordGate({ onSuccess }: { onSuccess: () => void }) {
       } else {
         setError('Falsches Passwort')
       }
-    } catch {
-      setError('Keine Verbindung – versuch\u2019s nochmal')
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err)
+      setError('Fehler: ' + msg)
     } finally {
       setLoading(false)
     }
