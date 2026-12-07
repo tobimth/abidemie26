@@ -18,6 +18,7 @@ export function Survey() {
   const navigate = useNavigate()
   const [questions, setQuestions] = useState<Question[]>([])
   const [answers, setAnswers] = useState<Answers>({})
+  const [accepted, setAccepted] = useState(false)
   const [currentIdx, setCurrentIdx] = useState(0)
   const [loading, setLoading] = useState(true)
   const [submitting, setSubmitting] = useState(false)
@@ -46,6 +47,25 @@ export function Survey() {
 
   if (loading) return <div className="page"><p>Laden...</p></div>
   if (questions.length === 0) return <div className="page"><p>Keine Fragen gefunden.</p></div>
+
+  if (!accepted) {
+    return (
+      <div className="page survey">
+        <h2 className="survey__question">Bevor es losgeht</h2>
+        <div className="survey__privacy">
+          <p>
+            Alle Antworten werden <strong>vollständig anonym</strong> gespeichert – ohne Namen, ohne Geräte-ID, ohne Zuordnung zu einer Person.
+          </p>
+          <p>
+            Die Daten werden ausschließlich für die Auswertung beim Abi-Treffen verwendet und nicht an Dritte weitergegeben.
+          </p>
+        </div>
+        <Button onClick={() => setAccepted(true)} fullWidth>
+          Verstanden, los geht's!
+        </Button>
+      </div>
+    )
+  }
 
   const q = questions[currentIdx]
   const isLast = currentIdx === questions.length - 1

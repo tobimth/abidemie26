@@ -1,19 +1,12 @@
-import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Logo } from '../components/Logo'
 import { Card } from '../components/Card'
-import { getResponseCount } from '../lib/api'
 import { useEventState } from '../lib/realtime'
 import './Home.css'
 
 export function Home() {
   const navigate = useNavigate()
-  const [responseCount, setResponseCount] = useState<number | null>(null)
   const { data: eventState } = useEventState()
-
-  useEffect(() => {
-    getResponseCount().then(setResponseCount).catch(() => {})
-  }, [])
 
   return (
     <div className="page home">
@@ -26,9 +19,6 @@ export function Home() {
         <Card onClick={() => navigate('/umfrage')}>
           <h2>Umfrage</h2>
           <p>Anonyme Fragen zu den letzten 5 Jahren</p>
-          {responseCount !== null && (
-            <span className="home__count">{responseCount} haben schon mitgemacht</span>
-          )}
         </Card>
 
         {eventState?.speeddating_open && (
