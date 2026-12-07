@@ -28,10 +28,6 @@ export function Home() {
           </Card>
         )}
       </div>
-
-      <button className="home__link" onClick={() => navigate('/ergebnisse')}>
-        Ergebnisse ansehen
-      </button>
     </div>
   )
 }
