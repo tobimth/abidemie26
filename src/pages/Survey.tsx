@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getSurveyQuestions, submitSurvey } from '../lib/api'
-import { EDITION } from '../config'
+import { EDITION, SURVEY_VERSION } from '../config'
 import type { Question, Answers, ScaleConfig } from '../types'
 import { Button } from '../components/Button'
 import { ProgressBar } from '../components/ProgressBar'
@@ -11,8 +11,8 @@ import { ScaleQuestion } from '../components/survey/ScaleQuestion'
 import { EstimateSlider } from '../components/survey/EstimateSlider'
 import './Survey.css'
 
-const STORAGE_KEY = `survey_draft_${EDITION}`
-const SUBMITTED_KEY = `survey_submitted_${EDITION}`
+const STORAGE_KEY = `survey_draft_${EDITION}_v${SURVEY_VERSION}`
+const SUBMITTED_KEY = `survey_submitted_${EDITION}_v${SURVEY_VERSION}`
 
 export function Survey() {
   const navigate = useNavigate()
