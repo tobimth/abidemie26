@@ -21,6 +21,11 @@ export function Home() {
           <p>Anonyme Fragen zu den letzten 5 Jahren</p>
         </Card>
 
+        <Card onClick={() => navigate('/ergebnisse')}>
+          <h2>Ergebnisse</h2>
+          <p>Ergebnisse der Umfrage anschauen</p>
+        </Card>
+
         {eventState?.speeddating_open && (
           <Card onClick={() => navigate('/speeddating')}>
             <h2>Speed-Dating</h2>

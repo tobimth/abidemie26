@@ -5,6 +5,7 @@ import { Home } from './pages/Home'
 import { Survey } from './pages/Survey'
 import { SurveyDone } from './pages/SurveyDone'
 import { SpeedDating } from './pages/SpeedDating'
+import { Results } from './pages/Results'
 import { Admin } from './pages/Admin'
 import { Beamer } from './pages/Beamer'
 
@@ -16,6 +17,7 @@ export function App() {
         <Route path="/umfrage" element={<RequireMember><Survey /></RequireMember>} />
         <Route path="/umfrage/danke" element={<RequireMember><SurveyDone /></RequireMember>} />
         <Route path="/speeddating" element={<RequireMember><SpeedDating /></RequireMember>} />
+        <Route path="/ergebnisse" element={<RequireMember><Results /></RequireMember>} />
         <Route path="/admin" element={<RequireMember><RequireAdmin><Admin /></RequireAdmin></RequireMember>} />
         <Route path="/beamer" element={<RequireMember><RequireAdmin><Beamer /></RequireAdmin></RequireMember>} />
       </Routes>
